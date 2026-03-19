@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,200;0,400;0,600;1,200;1,400;1,600&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+  padding:0;
+  margin:0;
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #2f3640;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+}
+.container{
+
+  width: 350px;
+  height: 250px;
+  background:linear-gradient(125deg,red,yellow);
+  color: white;
+  margin: auto;
+  border-radius: 10px;
+
+}
+
+.counter-heading{
+  text-align: center;
+  padding-top: 30px;
+  font-size: 20px;
+  font-weight: 600;
+}
+.count{
+  text-align: center;
+  padding-top: 20px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.btn{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+
+}
+.btn :nth-child(1){
+  background-color: green;
+  color: white;
+  padding: 5px 10px;
+  border:none;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+
+}
+.btn :nth-child(2){
+  background-color: red;
+  color: white;
+  padding: 5px 10px;
+  border:none;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.btn :nth-child(3){
+  background-color: rgb(7, 121, 166);
+  color: white;
+  padding: 5px 10px;
+  border:none;
+  border-radius: 10px;
+  font-size: 14px; 
+  cursor: pointer;
+}
+
+
+  
